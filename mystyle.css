@@ -1,0 +1,286 @@
+/* ===============================
+   Global Styles
+   =============================== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0 auto;
+  max-width: 1000px;
+  line-height: 1.7;
+  background-color: #fdf6f0; /* soft cream background */
+  color: #3e3a36; /* dark brown text */
+  padding: 30px;
+}
+
+h1, h2 {
+  color: #4a5a40; /* earthy green-brown */
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.main-title{
+	text-align: centre;
+}
+h1 {
+  border-bottom: 3px solid #4a5a40;
+  padding-bottom: 5px;
+}
+
+h2 {
+  margin-top: 40px;
+}
+
+
+/* ===============================
+   Navigation Bar
+   =============================== */
+nav {
+  display: flex;
+  justify-content: flex-start;
+  gap: 40px;
+  background-color: #6b4c3b; /* warm brown */
+  padding: 15px 30px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+nav a {
+  color: #fdf6f0; /* cream text */
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #8c6f52; /* lighter brown hover */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ===============================
+   Header / Intro with Headshot
+   =============================== */
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 50px;
+  background: linear-gradient(135deg, #e6f0e3, #ffffff); /* subtle cream-green gradient */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.headshot {
+  width: 160px;
+  height: auto;
+  /*border-radius: 50%;*/
+  float: left;
+  margin-right: 20px;
+  border: 3px solid #4a5a40; /* earthy green-brown border */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .intro {
+    flex-direction: column;
+    text-align: center;
+  }
+  .headshot {
+    width: 130px;
+  }
+}
+
+/* ===============================
+   Sections / Cards
+   =============================== */
+section {
+  background: #fffaf0; /* light cream section background */
+  padding: 25px 30px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  box-shadow: 0 6px 15px rgba(101, 67, 33, 0.08); /* subtle brown shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(101, 67, 33, 0.12);
+}
+
+/* ===============================
+   Gallery Hover Effect
+   =============================== */
+#gallery img {
+  max-width: 100%;
+  width: 300px;
+  height: auto;
+  display: inline-block;
+  margin: 10px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+#gallery img:hover {
+  transform: scale(1.05) rotate(1deg);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  filter: brightness(1.05);
+}
+
+/* ===============================
+   Tables (GIS-oriented)
+   =============================== */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 15px;
+  background: #f5f1e6; /* light cream table background */
+  font-family: 'Courier New', Courier, monospace;
+}
+
+th, td {
+  border: 1px solid #c1a68d; /* warm brown border */
+  padding: 10px 15px;
+  text-align: left;
+}
+
+th {
+  background-color: #6b4c3b; /* warm brown header */
+  color: #fdf6f0; /* cream text */
+}
+.term-header {
+	background-colour: #bbb;
+	font-weight: bold;
+}
+td {
+	transition: transform 0.3s ease;
+}
+td.course-code:hover {
+	transform: scale(1.2);
+	cursor: pointer;
+	background-colour: #f0f0f0;
+}
+a {
+	text-decoration: none;
+}
+/* ===============================
+   Lists / Skills
+   =============================== */
+ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 15px;
+}
+
+li::before {
+  content: "•";
+  color: #4a5a40; /* earthy green-brown */
+  position: absolute;
+  left: 0;
+}
+
+/* ===============================
+   Links
+   =============================== */
+a {
+  color: #4a5a40; /* earthy green-brown */
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #7d5a3c; /* lighter brown hover */
+  text-decoration: underline;
+}
+
+/* ===============================
+   Buttons
+   =============================== */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #6b4c3b; /* earthy brown */
+  color: #fdf6f0; /* cream text */
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #8c6f52; /* lighter brown hover */
+}
+
+/* ===============================
+   Footer / Contact
+   =============================== */
+footer, section#contact {
+  text-align: center;
+  color: #5a4b3c; /* earthy gray-brown */
+  font-size: 0.9em;
+}
+
+section#contact a {
+  display: inline-block;
+  margin: 5px 10px;
+}
+
+/* ===============================
+   References Section
+   =============================== */
+#references {
+  font-size: 0.85em;            /* smaller font than main content */
+  color: #5a4b3c;               /* subtle earthy gray-brown */
+  margin-top: 40px;              /* spacing above section */
+  border-top: 1px solid #c1a68d; /* subtle divider line */
+  padding-top: 15px;
+}
+
+#references h3 {
+  font-size: 1em;                /* slightly larger for heading */
+  color: #4a5a40;                /* earthy green-brown */
+  margin-bottom: 10px;
+}
+
+#references ul {
+  padding-left: 20px;
+}
+#references li::before {
+	content: none;
+}	
+
+#references a {
+  color: #6b4c3b;                /* earthy brown links */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#references a:hover {
+  color: #8c6f52;                /* lighter brown hover */
+  text-decoration: underline;
+}
+
+#references p {
+  font-size: 0.8em;              /* even smaller descriptive paragraph */
+  color: #5a4b3c;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+/* ===============================
+   Timestamp Section
+   =============================== */
+   
+#timestamp {
+	  font-size: 0.85em;            /* smaller font than main content */
+  color: #5a4b3c;               /* subtle earthy gray-brown */
+  margin-top: 40px;              /* spacing above section */
+  border-top: 1px solid #c1a68d; /* subtle divider line */
+  padding-top: 15px;
+}
